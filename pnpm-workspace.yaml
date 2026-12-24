@@ -13,7 +13,7 @@ catalog:
   '@svelte-vitals/vite': ^0.57.2
   '@sveltejs/adapter-static': ^4.0.1
   '@sveltejs/kit': ^3.5.3
-  '@sveltejs/vite-plugin-svelte': ^7.3.3
+  '@sveltejs/vite-plugin-svelte': ^7.4.0
   '@testing-library/jest-dom': ^7.0.1
   '@testing-library/svelte': ^5.4.2
   '@testing-library/user-event': ^14.6.15
