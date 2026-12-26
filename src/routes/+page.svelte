@@ -99,7 +99,7 @@
 <SiteMeta />
 
 <div class="app">
-  <header class="site-header" class:hidden={engineState.running}>
+  <header class={['site-header', { hidden: engineState.running }]}>
     <LogoMark />
     <h1 class="logo-text">ひといき</h1>
   </header>
@@ -122,7 +122,7 @@
 
   <SiteFooter {settings} hidden={engineState.running} />
 
-  <button type="button" class="settings-button" class:hidden={engineState.running} onclick={() => (sheetOpen = true)}>
+  <button type="button" class={['settings-button', { hidden: engineState.running }]} onclick={() => (sheetOpen = true)}>
     せってい
   </button>
 </div>

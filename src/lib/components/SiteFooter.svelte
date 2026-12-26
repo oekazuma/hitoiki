@@ -8,7 +8,7 @@
   const REPO_URL = 'https://github.com/oekazuma/hitoiki';
 </script>
 
-<footer class="site-footer" class:hidden>
+<footer class={['site-footer', { hidden }]}>
   <InstallHint {settings} />
   <p class="disclaimer">ひといきは医療行為を目的としたものではありません</p>
   <p class="footer-links">
