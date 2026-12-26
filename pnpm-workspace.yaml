@@ -27,7 +27,7 @@ catalog:
   happy-dom: ^20.14.6
   playwright: ^1.66.1
   prettier: ^3.10.3
-  prettier-plugin-svelte: ^4.1.1
+  prettier-plugin-svelte: ^4.2.0
   sharp: ^0.35.6
   svelte: ^5.63.0
   svelte-check: ^4.8.2
